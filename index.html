@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Subhani: Prayer Times &amp; Azan</title>
+<meta name="description" content="Privacy policy for Subhani, an offline-first Android app for prayer times, Qibla direction and automatic Adhan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕌</text></svg>">
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --surface: #ffffff;
+    --text: #1c2522;
+    --muted: #55645d;
+    --primary: #0b6b4e;
+    --accent: #b48608;
+    --border: #dbe3df;
+    --note-bg: #eef6f2;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #070e14;
+      --surface: #0d1a17;
+      --text: #e6efeb;
+      --muted: #9fb3aa;
+      --primary: #10b981;
+      --accent: #d4af37;
+      --border: #1f332c;
+      --note-bg: #0f241d;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+  }
+  header {
+    background: linear-gradient(135deg, #0b6b4e, #0d261c);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+  header p { margin: 0; opacity: .85; }
+  header .gold { color: #d4af37; font-weight: 600; letter-spacing: .04em; font-size: .85rem; text-transform: uppercase; margin-bottom: 10px; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 64px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 22px 8px;
+    margin-bottom: 18px;
+  }
+  .note {
+    background: var(--note-bg);
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 0 0 18px;
+  }
+  h2 { font-size: 1.2rem; margin: 0 0 10px; color: var(--primary); }
+  h3 { font-size: 1rem; margin: 16px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  .table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .93rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; }
+  a { color: var(--primary); }
+  nav ol { columns: 2; padding-left: 1.2rem; margin: 0 0 6px; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 0 18px 40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="gold">Privacy Policy</div>
+  <h1>Subhani – Prayer Times &amp; Azan</h1>
+  <p>Effective date: December 4, 2026 &nbsp;·&nbsp; Last updated: December 4, 2026</p>
+</header>
+
+<main>
+
+  <div class="note">
+    <strong>In short:</strong> Subhani has no accounts, no ads, no analytics and no servers of its own.
+    Your location and settings stay on your device. We do not collect, sell or share your personal information.
+  </div>
+
+  <div class="card">
+    <nav aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#about">About this policy</a></li>
+        <li><a href="#data">Information the app uses</a></li>
+        <li><a href="#geocoding">Location name lookup</a></li>
+        <li><a href="#permissions">Permissions we request</a></li>
+        <li><a href="#sharing">Sharing and third parties</a></li>
+        <li><a href="#storage">Storage, retention and deletion</a></li>
+        <li><a href="#children">Children’s privacy</a></li>
+        <li><a href="#accuracy">Accuracy of prayer times</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="card" id="about">
+    <h2>1. About this policy</h2>
+    <p>
+      This Privacy Policy explains how <strong>Subhani</strong> (“the app”, “we”, “us”), an Android application
+      for prayer times, Qibla direction and automatic Adhan playback, handles information.
+      The app is developed by <strong>Muhammad Usman Subhani</strong> (“the developer”).
+      The Android package name is <code>com.usman1subhani.subhani</code>.
+    </p>
+    <p>
+      By installing and using the app you agree to this policy. If you do not agree, please uninstall the app.
+    </p>
+  </div>
+
+  <div class="card" id="data">
+    <h2>2. Information the app uses</h2>
+    <p>Subhani works offline-first. Prayer times are calculated directly on your phone. The app uses the following information:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Information</th><th>Why it is used</th><th>Where it goes</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Location</strong> (precise or approximate GPS coordinates, or coordinates and a place name you enter manually)</td>
+            <td>To calculate prayer times and the Qibla direction for where you are</td>
+            <td>Stored only on your device. Not sent to the developer. See <a href="#geocoding">section 3</a> for the optional place-name lookup.</td>
+          </tr>
+          <tr>
+            <td><strong>Your preferences</strong> (calculation method, Asr setting, time adjustments, Jamaat times, Adhan and Dua choices, volume, reminder time, theme)</td>
+            <td>To personalise prayer times, reminders and audio</td>
+            <td>Stored only on your device</td>
+          </tr>
+          <tr>
+            <td><strong>Motion and compass sensor readings</strong> (magnetometer, accelerometer)</td>
+            <td>To point the Qibla compass</td>
+            <td>Processed live on your device and never stored or transmitted</td>
+          </tr>
+          <tr>
+            <td><strong>Scheduled alarms and notifications</strong></td>
+            <td>To play the Adhan and show reminders at prayer times, including after a device restart</td>
+            <td>Stored only on your device</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>What we do not collect:</strong> your name, email address, phone number, contacts, photos, files, microphone or camera data, advertising ID, device identifiers, or any account information. The app has no sign-up or login.</p>
+    <p><strong>No advertising or analytics.</strong> The app does not contain advertisements, behavioural tracking, or analytics or crash-reporting services.</p>
+  </div>
+
+  <div class="card" id="geocoding">
+    <h2>3. Location name lookup</h2>
+    <p>
+      When you choose “use current location”, the app may convert your GPS coordinates into a short city name
+      (for example, “Rawalpindi, Pakistan”) using the geocoding service built into Android.
+      This service is provided by your device and operating system (on most phones, Google Play services or the device manufacturer’s
+      equivalent). That means your coordinates may be sent to that provider to return a place name, and the lookup is
+      governed by the provider’s own privacy policy, not ours. The developer does not receive these coordinates or the result.
+    </p>
+    <p>
+      If you prefer, you can enter your city and coordinates manually. The app will then calculate prayer times without
+      using GPS.
+    </p>
+  </div>
+
+  <div class="card" id="permissions">
+    <h2>4. Permissions we request</h2>
+    <ul>
+      <li><strong>Location (fine and coarse)</strong> – to find your position for prayer times and Qibla. Used only while you set or refresh your location.</li>
+      <li><strong>Notifications</strong> – to show prayer-time notifications and reminders.</li>
+      <li><strong>Alarms &amp; reminders (exact alarms)</strong> – so the Adhan and notifications start at the precise prayer time.</li>
+      <li><strong>Foreground service (media playback) and wake lock</strong> – to keep the Adhan and Dua playing until they finish while the screen is off.</li>
+      <li><strong>Receive boot completed</strong> – to restore your prayer alarms after the phone restarts or the app updates.</li>
+    </ul>
+    <p>You can withdraw any permission at any time in your phone’s Settings. Some features, such as automatic Adhan or accurate times for your location, may stop working without them.</p>
+  </div>
+
+  <div class="card" id="sharing">
+    <h2>5. Sharing and third parties</h2>
+    <p>We do not sell, rent, trade or share your personal information. The app has no third-party advertising or analytics SDKs.</p>
+    <p>Some actions open other apps or services that you choose to use:</p>
+    <ul>
+      <li><strong>Rate the app</strong> and <strong>Share the app</strong> open Google Play or your share sheet. Their handling of data is governed by their own policies.</li>
+      <li><strong>Privacy policy</strong> opens this page in your web browser.</li>
+    </ul>
+    <p>We may disclose information only if required by law, though as the app does not collect personal information on our side, we hold nothing to disclose.</p>
+  </div>
+
+  <div class="card" id="storage">
+    <h2>6. Storage, retention and deletion</h2>
+    <p>
+      Everything the app stores is kept locally on your device in the app’s private storage. We keep no copy.
+      To delete it, clear the app’s data in <em>Android Settings → Apps → Subhani → Storage</em>, or uninstall the app.
+      You can also change or remove your saved location at any time from the app’s Settings.
+    </p>
+    <p>
+      If Android’s backup feature is turned on for your phone, your device may include the app’s settings in your own
+      Google account backup. That backup belongs to you and is managed by Google, not by the developer.
+    </p>
+    <p>Because we hold no personal data on any server, there is nothing for us to export or delete on your behalf.</p>
+  </div>
+
+  <div class="card" id="children">
+    <h2>7. Children’s privacy</h2>
+    <p>
+      The app is suitable for all ages and does not knowingly collect personal information from anyone, including children
+      under 13. Because the app stores nothing outside the device, no child’s information reaches the developer.
+    </p>
+  </div>
+
+  <div class="card" id="accuracy">
+    <h2>8. Accuracy of prayer times</h2>
+    <p>
+      Prayer times and Qibla direction are calculated mathematically and may differ slightly from your local mosque or
+      religious authority, depending on the calculation method, your location and device sensors. Please confirm
+      times with your local mosque when in doubt. Alarms and audio may be delayed or blocked by battery-saving features,
+      Do Not Disturb or manufacturer restrictions on your phone.
+    </p>
+  </div>
+
+  <div class="card" id="changes">
+    <h2>9. Changes to this policy</h2>
+    <p>
+      We may update this policy from time to time, for example if the app adds new features. The latest version is always
+      available at this page, with the “Last updated” date at the top. Significant changes will also be reflected in the app’s
+      Google Play listing.
+    </p>
+  </div>
+
+  <div class="card" id="contact">
+    <h2>10. Contact</h2>
+    <p>If you have questions about this policy or the app, please contact:</p>
+    <p>
+      <strong>Muhammad Usman Subhani</strong><br>
+      Email: <a href="mailto:usmansubhani595@gmail.com">usmansubhani595@gmail.com</a><br>
+      Rawalpindi, Pakistan
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Muhammad Usman Subhani. All rights reserved.
+</footer>
+
+</body>
+</html>
